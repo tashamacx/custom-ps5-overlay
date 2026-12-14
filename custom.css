@@ -7,6 +7,11 @@
 */
 
 /* Gamepad Viewer uses the legacy .ds4 class for its DualSense skin too. */
+
+/*
+  CUSTOM PS5 DUALSENSE OVERLAY
+*/
+
 .controller.ds4 {
   background-image:
     url("./assets/ps5_shell.png"),
@@ -15,6 +20,7 @@
   background-position: center center, center center;
   background-size: contain, contain;
 }
+
 
 /* Keep the controller transparent around the artwork. */
 .controller.ds4,
