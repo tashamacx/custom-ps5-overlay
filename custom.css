@@ -23,10 +23,7 @@
 
 
 /* Keep the controller transparent around the artwork. */
-.controller.ds4,
-.controller.ds4 * {
-  box-sizing: border-box;
-}
+
 
 /*
   NOTE:
