@@ -1,1 +1,12 @@
 
+/* CUSTOM PS5 DUALSENSE OVERLAY */
+
+.controller.ds4 {
+  background-image:
+    url("./assets/ps5_shell.png"),
+    url("./assets/ps5_base.png");
+  background-repeat: no-repeat, no-repeat;
+  background-position: center center, center center;
+  background-size: contain, contain;
+}
+
